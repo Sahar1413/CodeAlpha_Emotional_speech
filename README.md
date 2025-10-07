@@ -76,7 +76,7 @@ python download_assets.py
 
 This will:
 
-* Download the assets from Google Drive
+* Download the assets from Google Drive : https://drive.google.com/file/d/1gqlQqy_ojzzLXNUX2mT8FElxhIdzcZ_d/view?usp=drive_link
 * Extract them into:
 
   ```
